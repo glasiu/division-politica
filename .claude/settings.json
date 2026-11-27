@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '{\"systemMessage\": \"Recordatorio: el skill web-artifacts-builder esta instalado en .claude/skills/ (React + Tailwind + shadcn/ui, empaquetado en un solo HTML). Pidelo con /web-artifacts-builder cuando quieras crear una interfaz interactiva.\", \"hookSpecificOutput\": {\"hookEventName\": \"SessionStart\", \"additionalContext\": \"El skill web-artifacts-builder esta disponible en .claude/skills/web-artifacts-builder. Usalo para interfaces web complejas y multi-componente.\"}}'"
+          }
+        ]
+      }
+    ]
+  }
+}
